@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(to bottom, #0a0e27 0%, #1a1f3a 50%, #0a0e27 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+    overflow: hidden;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 800px;
+    background: rgba(10, 14, 39, 0.8);
+    border: 3px solid #00ff88;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.5);
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 2em;
+    color: #00ff88;
+    text-shadow: 0 0 10px #00ff88;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    background: rgba(0, 255, 136, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.stat {
+    font-size: 1.2em;
+}
+
+.label {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+#gameCanvas {
+    width: 100%;
+    height: 500px;
+    background: #000;
+    border: 2px solid #00ff88;
+    border-radius: 10px;
+    display: block;
+    cursor: none;
+}
+
+.start-screen, .game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(10, 14, 39, 0.95);
+    padding: 40px;
+    border: 3px solid #00ff88;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 50px rgba(0, 255, 136, 0.7);
+    z-index: 10;
+}
+
+.start-screen h2, .game-over h2 {
+    font-size: 2.5em;
+    color: #00ff88;
+    text-shadow: 0 0 15px #00ff88;
+    margin-bottom: 20px;
+}
+
+.instructions {
+    background: rgba(0, 255, 136, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.instructions h3 {
+    color: #00ff88;
+    margin-bottom: 15px;
+}
+
+.instructions p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+button {
+    background: #00ff88;
+    color: #0a0e27;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: 'Courier New', monospace;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #00dd77;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.8);
+}
+
+.hidden {
+    display: none !important;
+}
+
+.game-over p {
+    font-size: 1.3em;
+    margin: 10px 0;
+}
+
+#finalScore, #finalLevel {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+
+.stat {
+    animation: pulse 2s infinite;
+}
